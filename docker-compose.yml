@@ -1,0 +1,11 @@
+services:
+  train-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ds492-train-dev
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
+    stdin_open: true
+    tty: true

@@ -1,7 +1,5 @@
-FROM python:3.13.3
+FROM python:3.11-slim
 
-WORKDIR /main
+WORKDIR /workspace
 
-COPY . .
-
-CMD ["python", "main.py"]
+CMD ["sleep", "infinity"]
