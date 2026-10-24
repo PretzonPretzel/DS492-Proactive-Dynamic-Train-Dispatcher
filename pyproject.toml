@@ -1,0 +1,22 @@
+[project]
+name = "ds492-proactive-dynamic-train-dispatcher"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "ds2296@njit.edu" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyterlab>=4.6.4",
+    "numpy>=2.5.4",
+    "pandas>=3.1.0",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+ds492-proactive-dynamic-train-dispatcher = "ds492_proactive_dynamic_train_dispatcher:main"
+
+[build-system]
+requires = ["uv_build>=0.12.8,<0.13.0"]
+build-backend = "uv_build"
