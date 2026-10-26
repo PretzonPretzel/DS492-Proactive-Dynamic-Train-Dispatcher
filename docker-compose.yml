@@ -1,11 +1,11 @@
+version: '3.8'
 services:
-  train-dev:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    container_name: ds492-train-dev
-    working_dir: /workspace
+  jupyter:
+    build: .
+    ports:
+      - "127.0.0.1:8888:8888"
     volumes:
-      - ./:/workspace
-    stdin_open: true
-    tty: true
+      # Mount repo directory to sync notebook edits live with your host Git repo
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
