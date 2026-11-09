@@ -1,0 +1,70 @@
+name: ECML 2026 Evaluation
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "evaluation/ecml2026/**"
+      - ".github/workflows/ecml-evaluation.yml"
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: evaluation/ecml2026
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r submission/requirements.txt
+
+      - name: Extract benchmark scenarios
+        run: |
+          python -m zipfile -e \
+            reinforcement_learning/curriculum/example_curriculum.zip \
+            reinforcement_learning/curriculum/curriculum
+
+      - name: Evaluate SIPP baseline
+        run: |
+          python -m dev.evaluate \
+            --glob "reinforcement_learning/curriculum/curriculum/example_curriculum/*.pkl" \
+            --jobs 1 \
+            --out dev/results/sipp_ci.csv
+
+      - name: Build Docker image
+        run: |
+          docker build -t ds492-sipp -f Dockerfile .
+
+      - name: Run competition-compatible evaluation
+        run: |
+          mkdir -p outputs
+
+          docker run --rm \
+            -v "$PWD/outputs:/tmp" \
+            ds492-sipp \
+            flatland-trajectory-generate-from-policy \
+            --data-dir /tmp \
+            --rewards flatland.envs.rewards.ECML2026Rewards \
+            --env-path reinforcement_learning/sampling/level_0_scenario_1.pkl
+
+      - name: Verify trajectory output
+        run: |
+          test -s outputs/event_logs/ActionEvents.discrete_action.tsv
+          test -s outputs/event_logs/TrainMovementEvents.trains_arrived.tsv
+
+      - name: Upload evaluation results
+        uses: actions/upload-artifact@v4
+        with:
+          name: ecml2026-sipp-results
+          path: evaluation/ecml2026/dev/results/sipp_ci.csv
