@@ -1,4 +1,3 @@
-# DS492 - Proactive Dynamic Train Dispatcher
-
+# Group 3, DS492 Fall 2026 - Proactive Dynamic Train Dispatcher
 Team Leader: Thai Nguyen \
-Team Members: Zuhair Munawar, Preston Khorosh, David So
+Team Members: David So, Zuhair Munawar, Preston Khorosh
