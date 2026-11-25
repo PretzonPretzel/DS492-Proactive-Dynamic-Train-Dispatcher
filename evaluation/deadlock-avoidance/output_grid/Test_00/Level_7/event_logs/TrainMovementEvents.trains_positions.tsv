@@ -1,0 +1,757 @@
+episode_id	env_time	agent_id	position
+Test_00_Level_7	1	0	
+Test_00_Level_7	1	1	
+Test_00_Level_7	1	2	
+Test_00_Level_7	1	3	
+Test_00_Level_7	1	4	
+Test_00_Level_7	1	5	
+Test_00_Level_7	1	6	
+Test_00_Level_7	2	0	
+Test_00_Level_7	2	1	
+Test_00_Level_7	2	2	
+Test_00_Level_7	2	3	
+Test_00_Level_7	2	4	
+Test_00_Level_7	2	5	
+Test_00_Level_7	2	6	
+Test_00_Level_7	3	0	
+Test_00_Level_7	3	1	((8, 15), 2)
+Test_00_Level_7	3	2	
+Test_00_Level_7	3	3	
+Test_00_Level_7	3	4	
+Test_00_Level_7	3	5	
+Test_00_Level_7	3	6	
+Test_00_Level_7	4	0	
+Test_00_Level_7	4	1	((8, 15), 2)
+Test_00_Level_7	4	2	
+Test_00_Level_7	4	3	((8, 17), 2)
+Test_00_Level_7	4	4	
+Test_00_Level_7	4	5	
+Test_00_Level_7	4	6	
+Test_00_Level_7	5	0	
+Test_00_Level_7	5	1	((8, 15), 2)
+Test_00_Level_7	5	2	
+Test_00_Level_7	5	3	((8, 17), 2)
+Test_00_Level_7	5	4	
+Test_00_Level_7	5	5	
+Test_00_Level_7	5	6	
+Test_00_Level_7	6	0	
+Test_00_Level_7	6	1	((9, 15), 2)
+Test_00_Level_7	6	2	
+Test_00_Level_7	6	3	((8, 17), 2)
+Test_00_Level_7	6	4	
+Test_00_Level_7	6	5	
+Test_00_Level_7	6	6	
+Test_00_Level_7	7	0	
+Test_00_Level_7	7	1	((9, 15), 2)
+Test_00_Level_7	7	2	
+Test_00_Level_7	7	3	((8, 17), 2)
+Test_00_Level_7	7	4	
+Test_00_Level_7	7	5	
+Test_00_Level_7	7	6	
+Test_00_Level_7	8	0	
+Test_00_Level_7	8	1	((9, 15), 2)
+Test_00_Level_7	8	2	
+Test_00_Level_7	8	3	((9, 17), 2)
+Test_00_Level_7	8	4	
+Test_00_Level_7	8	5	
+Test_00_Level_7	8	6	
+Test_00_Level_7	9	0	
+Test_00_Level_7	9	1	((9, 16), 1)
+Test_00_Level_7	9	2	
+Test_00_Level_7	9	3	((9, 17), 2)
+Test_00_Level_7	9	4	
+Test_00_Level_7	9	5	
+Test_00_Level_7	9	6	
+Test_00_Level_7	10	0	
+Test_00_Level_7	10	1	((9, 16), 1)
+Test_00_Level_7	10	2	
+Test_00_Level_7	10	3	((9, 17), 2)
+Test_00_Level_7	10	4	
+Test_00_Level_7	10	5	
+Test_00_Level_7	10	6	
+Test_00_Level_7	11	0	
+Test_00_Level_7	11	1	((9, 16), 1)
+Test_00_Level_7	11	2	
+Test_00_Level_7	11	3	((9, 17), 2)
+Test_00_Level_7	11	4	
+Test_00_Level_7	11	5	
+Test_00_Level_7	11	6	
+Test_00_Level_7	12	0	
+Test_00_Level_7	12	1	((10, 16), 2)
+Test_00_Level_7	12	2	
+Test_00_Level_7	12	3	((10, 17), 2)
+Test_00_Level_7	12	4	
+Test_00_Level_7	12	5	
+Test_00_Level_7	12	6	
+Test_00_Level_7	13	0	
+Test_00_Level_7	13	1	((10, 16), 2)
+Test_00_Level_7	13	2	
+Test_00_Level_7	13	3	((10, 17), 2)
+Test_00_Level_7	13	4	
+Test_00_Level_7	13	5	
+Test_00_Level_7	13	6	
+Test_00_Level_7	14	0	
+Test_00_Level_7	14	1	((10, 16), 2)
+Test_00_Level_7	14	2	((19, 15), 0)
+Test_00_Level_7	14	3	((10, 17), 2)
+Test_00_Level_7	14	4	
+Test_00_Level_7	14	5	
+Test_00_Level_7	14	6	
+Test_00_Level_7	15	0	
+Test_00_Level_7	15	1	((11, 16), 2)
+Test_00_Level_7	15	2	((18, 15), 0)
+Test_00_Level_7	15	3	((10, 17), 2)
+Test_00_Level_7	15	4	
+Test_00_Level_7	15	5	
+Test_00_Level_7	15	6	
+Test_00_Level_7	16	0	
+Test_00_Level_7	16	1	((11, 16), 2)
+Test_00_Level_7	16	2	((17, 15), 0)
+Test_00_Level_7	16	3	((10, 17), 2)
+Test_00_Level_7	16	4	
+Test_00_Level_7	16	5	
+Test_00_Level_7	16	6	
+Test_00_Level_7	17	0	
+Test_00_Level_7	17	1	((11, 16), 2)
+Test_00_Level_7	17	2	((16, 15), 0)
+Test_00_Level_7	17	3	((10, 17), 2)
+Test_00_Level_7	17	4	
+Test_00_Level_7	17	5	
+Test_00_Level_7	17	6	
+Test_00_Level_7	18	0	
+Test_00_Level_7	18	1	((12, 16), 2)
+Test_00_Level_7	18	2	((16, 15), 0)
+Test_00_Level_7	18	3	((10, 17), 2)
+Test_00_Level_7	18	4	
+Test_00_Level_7	18	5	
+Test_00_Level_7	18	6	
+Test_00_Level_7	19	0	
+Test_00_Level_7	19	1	((12, 16), 2)
+Test_00_Level_7	19	2	((16, 15), 0)
+Test_00_Level_7	19	3	((11, 17), 2)
+Test_00_Level_7	19	4	
+Test_00_Level_7	19	5	
+Test_00_Level_7	19	6	
+Test_00_Level_7	20	0	
+Test_00_Level_7	20	1	((12, 16), 2)
+Test_00_Level_7	20	2	((16, 15), 0)
+Test_00_Level_7	20	3	((11, 17), 2)
+Test_00_Level_7	20	4	
+Test_00_Level_7	20	5	((8, 17), 2)
+Test_00_Level_7	20	6	
+Test_00_Level_7	21	0	
+Test_00_Level_7	21	1	((13, 16), 2)
+Test_00_Level_7	21	2	((16, 15), 0)
+Test_00_Level_7	21	3	((11, 17), 2)
+Test_00_Level_7	21	4	
+Test_00_Level_7	21	5	((9, 17), 2)
+Test_00_Level_7	21	6	
+Test_00_Level_7	22	0	
+Test_00_Level_7	22	1	((13, 16), 2)
+Test_00_Level_7	22	2	((16, 15), 0)
+Test_00_Level_7	22	3	((11, 17), 2)
+Test_00_Level_7	22	4	
+Test_00_Level_7	22	5	((10, 17), 2)
+Test_00_Level_7	22	6	
+Test_00_Level_7	23	0	
+Test_00_Level_7	23	1	((13, 16), 2)
+Test_00_Level_7	23	2	((16, 15), 0)
+Test_00_Level_7	23	3	((11, 16), 3)
+Test_00_Level_7	23	4	
+Test_00_Level_7	23	5	((11, 17), 2)
+Test_00_Level_7	23	6	
+Test_00_Level_7	24	0	
+Test_00_Level_7	24	1	((14, 16), 2)
+Test_00_Level_7	24	2	((16, 15), 0)
+Test_00_Level_7	24	3	((11, 16), 3)
+Test_00_Level_7	24	4	
+Test_00_Level_7	24	5	((11, 17), 2)
+Test_00_Level_7	24	6	
+Test_00_Level_7	25	0	
+Test_00_Level_7	25	1	((14, 16), 2)
+Test_00_Level_7	25	2	((16, 15), 0)
+Test_00_Level_7	25	3	((11, 16), 3)
+Test_00_Level_7	25	4	
+Test_00_Level_7	25	5	((11, 17), 2)
+Test_00_Level_7	25	6	((8, 17), 2)
+Test_00_Level_7	26	0	
+Test_00_Level_7	26	1	((14, 16), 2)
+Test_00_Level_7	26	2	((16, 15), 0)
+Test_00_Level_7	26	3	((11, 16), 3)
+Test_00_Level_7	26	4	
+Test_00_Level_7	26	5	((11, 17), 2)
+Test_00_Level_7	26	6	((9, 17), 2)
+Test_00_Level_7	27	0	
+Test_00_Level_7	27	1	((14, 15), 3)
+Test_00_Level_7	27	2	((16, 15), 0)
+Test_00_Level_7	27	3	((12, 16), 2)
+Test_00_Level_7	27	4	
+Test_00_Level_7	27	5	((11, 16), 3)
+Test_00_Level_7	27	6	((10, 17), 2)
+Test_00_Level_7	28	0	
+Test_00_Level_7	28	1	((14, 15), 3)
+Test_00_Level_7	28	2	((16, 15), 0)
+Test_00_Level_7	28	3	((12, 16), 2)
+Test_00_Level_7	28	4	
+Test_00_Level_7	28	5	((11, 16), 3)
+Test_00_Level_7	28	6	((11, 17), 2)
+Test_00_Level_7	29	0	
+Test_00_Level_7	29	1	((14, 15), 3)
+Test_00_Level_7	29	2	((16, 15), 0)
+Test_00_Level_7	29	3	((12, 16), 2)
+Test_00_Level_7	29	4	
+Test_00_Level_7	29	5	((11, 16), 3)
+Test_00_Level_7	29	6	((11, 17), 2)
+Test_00_Level_7	30	0	
+Test_00_Level_7	30	1	((14, 14), 3)
+Test_00_Level_7	30	2	((16, 15), 0)
+Test_00_Level_7	30	3	((12, 16), 2)
+Test_00_Level_7	30	4	
+Test_00_Level_7	30	5	((11, 16), 3)
+Test_00_Level_7	30	6	((11, 17), 2)
+Test_00_Level_7	31	0	
+Test_00_Level_7	31	1	((14, 14), 3)
+Test_00_Level_7	31	2	((16, 15), 0)
+Test_00_Level_7	31	3	((13, 16), 2)
+Test_00_Level_7	31	4	
+Test_00_Level_7	31	5	((12, 16), 2)
+Test_00_Level_7	31	6	((11, 16), 3)
+Test_00_Level_7	32	0	
+Test_00_Level_7	32	1	((14, 14), 3)
+Test_00_Level_7	32	2	((16, 15), 0)
+Test_00_Level_7	32	3	((13, 16), 2)
+Test_00_Level_7	32	4	
+Test_00_Level_7	32	5	((12, 16), 2)
+Test_00_Level_7	32	6	((11, 16), 3)
+Test_00_Level_7	33	0	
+Test_00_Level_7	33	1	((15, 14), 2)
+Test_00_Level_7	33	2	((16, 15), 0)
+Test_00_Level_7	33	3	((13, 16), 2)
+Test_00_Level_7	33	4	
+Test_00_Level_7	33	5	((12, 16), 2)
+Test_00_Level_7	33	6	((11, 16), 3)
+Test_00_Level_7	34	0	
+Test_00_Level_7	34	1	((15, 14), 2)
+Test_00_Level_7	34	2	((16, 15), 0)
+Test_00_Level_7	34	3	((13, 16), 2)
+Test_00_Level_7	34	4	
+Test_00_Level_7	34	5	((12, 16), 2)
+Test_00_Level_7	34	6	((11, 16), 3)
+Test_00_Level_7	35	0	
+Test_00_Level_7	35	1	((15, 14), 2)
+Test_00_Level_7	35	2	((16, 15), 0)
+Test_00_Level_7	35	3	((14, 16), 2)
+Test_00_Level_7	35	4	
+Test_00_Level_7	35	5	((13, 16), 2)
+Test_00_Level_7	35	6	((12, 16), 2)
+Test_00_Level_7	36	0	
+Test_00_Level_7	36	1	((16, 14), 2)
+Test_00_Level_7	36	2	((16, 15), 0)
+Test_00_Level_7	36	3	((14, 16), 2)
+Test_00_Level_7	36	4	
+Test_00_Level_7	36	5	((13, 16), 2)
+Test_00_Level_7	36	6	((12, 16), 2)
+Test_00_Level_7	37	0	
+Test_00_Level_7	37	1	((16, 14), 2)
+Test_00_Level_7	37	2	((16, 15), 0)
+Test_00_Level_7	37	3	((14, 16), 2)
+Test_00_Level_7	37	4	
+Test_00_Level_7	37	5	((13, 16), 2)
+Test_00_Level_7	37	6	((12, 16), 2)
+Test_00_Level_7	38	0	
+Test_00_Level_7	38	1	((16, 14), 2)
+Test_00_Level_7	38	2	((16, 15), 0)
+Test_00_Level_7	38	3	((14, 16), 2)
+Test_00_Level_7	38	4	
+Test_00_Level_7	38	5	((13, 16), 2)
+Test_00_Level_7	38	6	((12, 16), 2)
+Test_00_Level_7	39	0	
+Test_00_Level_7	39	1	((17, 14), 2)
+Test_00_Level_7	39	2	((16, 15), 0)
+Test_00_Level_7	39	3	((14, 16), 2)
+Test_00_Level_7	39	4	
+Test_00_Level_7	39	5	((13, 16), 2)
+Test_00_Level_7	39	6	((12, 16), 2)
+Test_00_Level_7	40	0	
+Test_00_Level_7	40	1	((17, 14), 2)
+Test_00_Level_7	40	2	((16, 15), 0)
+Test_00_Level_7	40	3	((14, 16), 2)
+Test_00_Level_7	40	4	
+Test_00_Level_7	40	5	((13, 16), 2)
+Test_00_Level_7	40	6	((12, 16), 2)
+Test_00_Level_7	41	0	
+Test_00_Level_7	41	1	((17, 14), 2)
+Test_00_Level_7	41	2	((16, 15), 0)
+Test_00_Level_7	41	3	((14, 16), 2)
+Test_00_Level_7	41	4	
+Test_00_Level_7	41	5	((13, 16), 2)
+Test_00_Level_7	41	6	((12, 16), 2)
+Test_00_Level_7	42	0	
+Test_00_Level_7	42	1	((18, 14), 2)
+Test_00_Level_7	42	2	((16, 15), 0)
+Test_00_Level_7	42	3	((14, 16), 2)
+Test_00_Level_7	42	4	
+Test_00_Level_7	42	5	((13, 16), 2)
+Test_00_Level_7	42	6	((12, 16), 2)
+Test_00_Level_7	43	0	
+Test_00_Level_7	43	1	((18, 14), 2)
+Test_00_Level_7	43	2	((16, 15), 0)
+Test_00_Level_7	43	3	((14, 16), 2)
+Test_00_Level_7	43	4	
+Test_00_Level_7	43	5	((13, 16), 2)
+Test_00_Level_7	43	6	((12, 16), 2)
+Test_00_Level_7	44	0	
+Test_00_Level_7	44	1	((18, 14), 2)
+Test_00_Level_7	44	2	((16, 15), 0)
+Test_00_Level_7	44	3	((14, 16), 2)
+Test_00_Level_7	44	4	
+Test_00_Level_7	44	5	((13, 16), 2)
+Test_00_Level_7	44	6	((12, 16), 2)
+Test_00_Level_7	45	0	
+Test_00_Level_7	45	1	
+Test_00_Level_7	45	2	((16, 15), 0)
+Test_00_Level_7	45	3	((14, 16), 2)
+Test_00_Level_7	45	4	
+Test_00_Level_7	45	5	((13, 16), 2)
+Test_00_Level_7	45	6	((12, 16), 2)
+Test_00_Level_7	46	0	
+Test_00_Level_7	46	1	
+Test_00_Level_7	46	2	((16, 15), 0)
+Test_00_Level_7	46	3	((14, 16), 2)
+Test_00_Level_7	46	4	
+Test_00_Level_7	46	5	((13, 16), 2)
+Test_00_Level_7	46	6	((12, 16), 2)
+Test_00_Level_7	47	0	
+Test_00_Level_7	47	1	
+Test_00_Level_7	47	2	((16, 15), 0)
+Test_00_Level_7	47	3	((14, 16), 2)
+Test_00_Level_7	47	4	
+Test_00_Level_7	47	5	((13, 16), 2)
+Test_00_Level_7	47	6	((12, 16), 2)
+Test_00_Level_7	48	0	
+Test_00_Level_7	48	1	
+Test_00_Level_7	48	2	((16, 15), 0)
+Test_00_Level_7	48	3	((14, 16), 2)
+Test_00_Level_7	48	4	
+Test_00_Level_7	48	5	((13, 16), 2)
+Test_00_Level_7	48	6	((12, 16), 2)
+Test_00_Level_7	49	0	
+Test_00_Level_7	49	1	
+Test_00_Level_7	49	2	((16, 15), 0)
+Test_00_Level_7	49	3	((14, 16), 2)
+Test_00_Level_7	49	4	
+Test_00_Level_7	49	5	((13, 16), 2)
+Test_00_Level_7	49	6	((12, 16), 2)
+Test_00_Level_7	50	0	
+Test_00_Level_7	50	1	
+Test_00_Level_7	50	2	((16, 15), 0)
+Test_00_Level_7	50	3	((14, 16), 2)
+Test_00_Level_7	50	4	
+Test_00_Level_7	50	5	((13, 16), 2)
+Test_00_Level_7	50	6	((12, 16), 2)
+Test_00_Level_7	51	0	
+Test_00_Level_7	51	1	
+Test_00_Level_7	51	2	((16, 15), 0)
+Test_00_Level_7	51	3	((14, 16), 2)
+Test_00_Level_7	51	4	
+Test_00_Level_7	51	5	((13, 16), 2)
+Test_00_Level_7	51	6	((12, 16), 2)
+Test_00_Level_7	52	0	
+Test_00_Level_7	52	1	
+Test_00_Level_7	52	2	((16, 15), 0)
+Test_00_Level_7	52	3	((14, 16), 2)
+Test_00_Level_7	52	4	
+Test_00_Level_7	52	5	((13, 16), 2)
+Test_00_Level_7	52	6	((12, 16), 2)
+Test_00_Level_7	53	0	
+Test_00_Level_7	53	1	
+Test_00_Level_7	53	2	((16, 15), 0)
+Test_00_Level_7	53	3	((14, 16), 2)
+Test_00_Level_7	53	4	
+Test_00_Level_7	53	5	((13, 16), 2)
+Test_00_Level_7	53	6	((12, 16), 2)
+Test_00_Level_7	54	0	
+Test_00_Level_7	54	1	
+Test_00_Level_7	54	2	((16, 15), 0)
+Test_00_Level_7	54	3	((14, 16), 2)
+Test_00_Level_7	54	4	
+Test_00_Level_7	54	5	((13, 16), 2)
+Test_00_Level_7	54	6	((12, 16), 2)
+Test_00_Level_7	55	0	
+Test_00_Level_7	55	1	
+Test_00_Level_7	55	2	((16, 15), 0)
+Test_00_Level_7	55	3	((14, 16), 2)
+Test_00_Level_7	55	4	
+Test_00_Level_7	55	5	((13, 16), 2)
+Test_00_Level_7	55	6	((12, 16), 2)
+Test_00_Level_7	56	0	
+Test_00_Level_7	56	1	
+Test_00_Level_7	56	2	((16, 15), 0)
+Test_00_Level_7	56	3	((14, 16), 2)
+Test_00_Level_7	56	4	
+Test_00_Level_7	56	5	((13, 16), 2)
+Test_00_Level_7	56	6	((12, 16), 2)
+Test_00_Level_7	57	0	
+Test_00_Level_7	57	1	
+Test_00_Level_7	57	2	((16, 15), 0)
+Test_00_Level_7	57	3	((14, 16), 2)
+Test_00_Level_7	57	4	
+Test_00_Level_7	57	5	((13, 16), 2)
+Test_00_Level_7	57	6	((12, 16), 2)
+Test_00_Level_7	58	0	
+Test_00_Level_7	58	1	
+Test_00_Level_7	58	2	((16, 15), 0)
+Test_00_Level_7	58	3	((14, 16), 2)
+Test_00_Level_7	58	4	
+Test_00_Level_7	58	5	((13, 16), 2)
+Test_00_Level_7	58	6	((12, 16), 2)
+Test_00_Level_7	59	0	
+Test_00_Level_7	59	1	
+Test_00_Level_7	59	2	((16, 15), 0)
+Test_00_Level_7	59	3	((14, 16), 2)
+Test_00_Level_7	59	4	
+Test_00_Level_7	59	5	((13, 16), 2)
+Test_00_Level_7	59	6	((12, 16), 2)
+Test_00_Level_7	60	0	
+Test_00_Level_7	60	1	
+Test_00_Level_7	60	2	((16, 15), 0)
+Test_00_Level_7	60	3	((14, 16), 2)
+Test_00_Level_7	60	4	
+Test_00_Level_7	60	5	((13, 16), 2)
+Test_00_Level_7	60	6	((12, 16), 2)
+Test_00_Level_7	61	0	
+Test_00_Level_7	61	1	
+Test_00_Level_7	61	2	((16, 15), 0)
+Test_00_Level_7	61	3	((14, 16), 2)
+Test_00_Level_7	61	4	
+Test_00_Level_7	61	5	((13, 16), 2)
+Test_00_Level_7	61	6	((12, 16), 2)
+Test_00_Level_7	62	0	
+Test_00_Level_7	62	1	
+Test_00_Level_7	62	2	((16, 15), 0)
+Test_00_Level_7	62	3	((14, 16), 2)
+Test_00_Level_7	62	4	
+Test_00_Level_7	62	5	((13, 16), 2)
+Test_00_Level_7	62	6	((12, 16), 2)
+Test_00_Level_7	63	0	
+Test_00_Level_7	63	1	
+Test_00_Level_7	63	2	((16, 15), 0)
+Test_00_Level_7	63	3	((14, 16), 2)
+Test_00_Level_7	63	4	
+Test_00_Level_7	63	5	((13, 16), 2)
+Test_00_Level_7	63	6	((12, 16), 2)
+Test_00_Level_7	64	0	
+Test_00_Level_7	64	1	
+Test_00_Level_7	64	2	((16, 15), 0)
+Test_00_Level_7	64	3	((14, 16), 2)
+Test_00_Level_7	64	4	
+Test_00_Level_7	64	5	((13, 16), 2)
+Test_00_Level_7	64	6	((12, 16), 2)
+Test_00_Level_7	65	0	
+Test_00_Level_7	65	1	
+Test_00_Level_7	65	2	((16, 15), 0)
+Test_00_Level_7	65	3	((14, 16), 2)
+Test_00_Level_7	65	4	
+Test_00_Level_7	65	5	((13, 16), 2)
+Test_00_Level_7	65	6	((12, 16), 2)
+Test_00_Level_7	66	0	
+Test_00_Level_7	66	1	
+Test_00_Level_7	66	2	((16, 15), 0)
+Test_00_Level_7	66	3	((14, 16), 2)
+Test_00_Level_7	66	4	
+Test_00_Level_7	66	5	((13, 16), 2)
+Test_00_Level_7	66	6	((12, 16), 2)
+Test_00_Level_7	67	0	
+Test_00_Level_7	67	1	
+Test_00_Level_7	67	2	((16, 15), 0)
+Test_00_Level_7	67	3	((14, 16), 2)
+Test_00_Level_7	67	4	
+Test_00_Level_7	67	5	((13, 16), 2)
+Test_00_Level_7	67	6	((12, 16), 2)
+Test_00_Level_7	68	0	
+Test_00_Level_7	68	1	
+Test_00_Level_7	68	2	((16, 15), 0)
+Test_00_Level_7	68	3	((14, 16), 2)
+Test_00_Level_7	68	4	
+Test_00_Level_7	68	5	((13, 16), 2)
+Test_00_Level_7	68	6	((12, 16), 2)
+Test_00_Level_7	69	0	
+Test_00_Level_7	69	1	
+Test_00_Level_7	69	2	((16, 15), 0)
+Test_00_Level_7	69	3	((14, 16), 2)
+Test_00_Level_7	69	4	
+Test_00_Level_7	69	5	((13, 16), 2)
+Test_00_Level_7	69	6	((12, 16), 2)
+Test_00_Level_7	70	0	
+Test_00_Level_7	70	1	
+Test_00_Level_7	70	2	((16, 15), 0)
+Test_00_Level_7	70	3	((14, 16), 2)
+Test_00_Level_7	70	4	
+Test_00_Level_7	70	5	((13, 16), 2)
+Test_00_Level_7	70	6	((12, 16), 2)
+Test_00_Level_7	71	0	
+Test_00_Level_7	71	1	
+Test_00_Level_7	71	2	((16, 15), 0)
+Test_00_Level_7	71	3	((14, 16), 2)
+Test_00_Level_7	71	4	
+Test_00_Level_7	71	5	((13, 16), 2)
+Test_00_Level_7	71	6	((12, 16), 2)
+Test_00_Level_7	72	0	
+Test_00_Level_7	72	1	
+Test_00_Level_7	72	2	((16, 15), 0)
+Test_00_Level_7	72	3	((14, 16), 2)
+Test_00_Level_7	72	4	
+Test_00_Level_7	72	5	((13, 16), 2)
+Test_00_Level_7	72	6	((12, 16), 2)
+Test_00_Level_7	73	0	
+Test_00_Level_7	73	1	
+Test_00_Level_7	73	2	((16, 15), 0)
+Test_00_Level_7	73	3	((14, 16), 2)
+Test_00_Level_7	73	4	
+Test_00_Level_7	73	5	((13, 16), 2)
+Test_00_Level_7	73	6	((12, 16), 2)
+Test_00_Level_7	74	0	
+Test_00_Level_7	74	1	
+Test_00_Level_7	74	2	((16, 15), 0)
+Test_00_Level_7	74	3	((14, 16), 2)
+Test_00_Level_7	74	4	
+Test_00_Level_7	74	5	((13, 16), 2)
+Test_00_Level_7	74	6	((12, 16), 2)
+Test_00_Level_7	75	0	
+Test_00_Level_7	75	1	
+Test_00_Level_7	75	2	((16, 15), 0)
+Test_00_Level_7	75	3	((14, 16), 2)
+Test_00_Level_7	75	4	
+Test_00_Level_7	75	5	((13, 16), 2)
+Test_00_Level_7	75	6	((12, 16), 2)
+Test_00_Level_7	76	0	
+Test_00_Level_7	76	1	
+Test_00_Level_7	76	2	((16, 15), 0)
+Test_00_Level_7	76	3	((14, 16), 2)
+Test_00_Level_7	76	4	
+Test_00_Level_7	76	5	((13, 16), 2)
+Test_00_Level_7	76	6	((12, 16), 2)
+Test_00_Level_7	77	0	
+Test_00_Level_7	77	1	
+Test_00_Level_7	77	2	((16, 15), 0)
+Test_00_Level_7	77	3	((14, 16), 2)
+Test_00_Level_7	77	4	
+Test_00_Level_7	77	5	((13, 16), 2)
+Test_00_Level_7	77	6	((12, 16), 2)
+Test_00_Level_7	78	0	
+Test_00_Level_7	78	1	
+Test_00_Level_7	78	2	((16, 15), 0)
+Test_00_Level_7	78	3	((14, 16), 2)
+Test_00_Level_7	78	4	
+Test_00_Level_7	78	5	((13, 16), 2)
+Test_00_Level_7	78	6	((12, 16), 2)
+Test_00_Level_7	79	0	
+Test_00_Level_7	79	1	
+Test_00_Level_7	79	2	((16, 15), 0)
+Test_00_Level_7	79	3	((14, 16), 2)
+Test_00_Level_7	79	4	
+Test_00_Level_7	79	5	((13, 16), 2)
+Test_00_Level_7	79	6	((12, 16), 2)
+Test_00_Level_7	80	0	
+Test_00_Level_7	80	1	
+Test_00_Level_7	80	2	((16, 15), 0)
+Test_00_Level_7	80	3	((14, 16), 2)
+Test_00_Level_7	80	4	
+Test_00_Level_7	80	5	((13, 16), 2)
+Test_00_Level_7	80	6	((12, 16), 2)
+Test_00_Level_7	81	0	
+Test_00_Level_7	81	1	
+Test_00_Level_7	81	2	((16, 15), 0)
+Test_00_Level_7	81	3	((14, 16), 2)
+Test_00_Level_7	81	4	
+Test_00_Level_7	81	5	((13, 16), 2)
+Test_00_Level_7	81	6	((12, 16), 2)
+Test_00_Level_7	82	0	
+Test_00_Level_7	82	1	
+Test_00_Level_7	82	2	((16, 15), 0)
+Test_00_Level_7	82	3	((14, 16), 2)
+Test_00_Level_7	82	4	
+Test_00_Level_7	82	5	((13, 16), 2)
+Test_00_Level_7	82	6	((12, 16), 2)
+Test_00_Level_7	83	0	
+Test_00_Level_7	83	1	
+Test_00_Level_7	83	2	((16, 15), 0)
+Test_00_Level_7	83	3	((14, 16), 2)
+Test_00_Level_7	83	4	
+Test_00_Level_7	83	5	((13, 16), 2)
+Test_00_Level_7	83	6	((12, 16), 2)
+Test_00_Level_7	84	0	
+Test_00_Level_7	84	1	
+Test_00_Level_7	84	2	((16, 15), 0)
+Test_00_Level_7	84	3	((14, 16), 2)
+Test_00_Level_7	84	4	
+Test_00_Level_7	84	5	((13, 16), 2)
+Test_00_Level_7	84	6	((12, 16), 2)
+Test_00_Level_7	85	0	
+Test_00_Level_7	85	1	
+Test_00_Level_7	85	2	((16, 15), 0)
+Test_00_Level_7	85	3	((14, 16), 2)
+Test_00_Level_7	85	4	
+Test_00_Level_7	85	5	((13, 16), 2)
+Test_00_Level_7	85	6	((12, 16), 2)
+Test_00_Level_7	86	0	
+Test_00_Level_7	86	1	
+Test_00_Level_7	86	2	((16, 15), 0)
+Test_00_Level_7	86	3	((14, 16), 2)
+Test_00_Level_7	86	4	
+Test_00_Level_7	86	5	((13, 16), 2)
+Test_00_Level_7	86	6	((12, 16), 2)
+Test_00_Level_7	87	0	
+Test_00_Level_7	87	1	
+Test_00_Level_7	87	2	((16, 15), 0)
+Test_00_Level_7	87	3	((14, 16), 2)
+Test_00_Level_7	87	4	
+Test_00_Level_7	87	5	((13, 16), 2)
+Test_00_Level_7	87	6	((12, 16), 2)
+Test_00_Level_7	88	0	
+Test_00_Level_7	88	1	
+Test_00_Level_7	88	2	((16, 15), 0)
+Test_00_Level_7	88	3	((14, 16), 2)
+Test_00_Level_7	88	4	
+Test_00_Level_7	88	5	((13, 16), 2)
+Test_00_Level_7	88	6	((12, 16), 2)
+Test_00_Level_7	89	0	
+Test_00_Level_7	89	1	
+Test_00_Level_7	89	2	((16, 15), 0)
+Test_00_Level_7	89	3	((14, 16), 2)
+Test_00_Level_7	89	4	
+Test_00_Level_7	89	5	((13, 16), 2)
+Test_00_Level_7	89	6	((12, 16), 2)
+Test_00_Level_7	90	0	
+Test_00_Level_7	90	1	
+Test_00_Level_7	90	2	((16, 15), 0)
+Test_00_Level_7	90	3	((14, 16), 2)
+Test_00_Level_7	90	4	
+Test_00_Level_7	90	5	((13, 16), 2)
+Test_00_Level_7	90	6	((12, 16), 2)
+Test_00_Level_7	91	0	
+Test_00_Level_7	91	1	
+Test_00_Level_7	91	2	((16, 15), 0)
+Test_00_Level_7	91	3	((14, 16), 2)
+Test_00_Level_7	91	4	
+Test_00_Level_7	91	5	((13, 16), 2)
+Test_00_Level_7	91	6	((12, 16), 2)
+Test_00_Level_7	92	0	
+Test_00_Level_7	92	1	
+Test_00_Level_7	92	2	((16, 15), 0)
+Test_00_Level_7	92	3	((14, 16), 2)
+Test_00_Level_7	92	4	
+Test_00_Level_7	92	5	((13, 16), 2)
+Test_00_Level_7	92	6	((12, 16), 2)
+Test_00_Level_7	93	0	
+Test_00_Level_7	93	1	
+Test_00_Level_7	93	2	((16, 15), 0)
+Test_00_Level_7	93	3	((14, 16), 2)
+Test_00_Level_7	93	4	
+Test_00_Level_7	93	5	((13, 16), 2)
+Test_00_Level_7	93	6	((12, 16), 2)
+Test_00_Level_7	94	0	
+Test_00_Level_7	94	1	
+Test_00_Level_7	94	2	((16, 15), 0)
+Test_00_Level_7	94	3	((14, 16), 2)
+Test_00_Level_7	94	4	
+Test_00_Level_7	94	5	((13, 16), 2)
+Test_00_Level_7	94	6	((12, 16), 2)
+Test_00_Level_7	95	0	
+Test_00_Level_7	95	1	
+Test_00_Level_7	95	2	((16, 15), 0)
+Test_00_Level_7	95	3	((14, 16), 2)
+Test_00_Level_7	95	4	
+Test_00_Level_7	95	5	((13, 16), 2)
+Test_00_Level_7	95	6	((12, 16), 2)
+Test_00_Level_7	96	0	
+Test_00_Level_7	96	1	
+Test_00_Level_7	96	2	((16, 15), 0)
+Test_00_Level_7	96	3	((14, 16), 2)
+Test_00_Level_7	96	4	
+Test_00_Level_7	96	5	((13, 16), 2)
+Test_00_Level_7	96	6	((12, 16), 2)
+Test_00_Level_7	97	0	
+Test_00_Level_7	97	1	
+Test_00_Level_7	97	2	((16, 15), 0)
+Test_00_Level_7	97	3	((14, 16), 2)
+Test_00_Level_7	97	4	
+Test_00_Level_7	97	5	((13, 16), 2)
+Test_00_Level_7	97	6	((12, 16), 2)
+Test_00_Level_7	98	0	
+Test_00_Level_7	98	1	
+Test_00_Level_7	98	2	((16, 15), 0)
+Test_00_Level_7	98	3	((14, 16), 2)
+Test_00_Level_7	98	4	
+Test_00_Level_7	98	5	((13, 16), 2)
+Test_00_Level_7	98	6	((12, 16), 2)
+Test_00_Level_7	99	0	
+Test_00_Level_7	99	1	
+Test_00_Level_7	99	2	((16, 15), 0)
+Test_00_Level_7	99	3	((14, 16), 2)
+Test_00_Level_7	99	4	
+Test_00_Level_7	99	5	((13, 16), 2)
+Test_00_Level_7	99	6	((12, 16), 2)
+Test_00_Level_7	100	0	
+Test_00_Level_7	100	1	
+Test_00_Level_7	100	2	((16, 15), 0)
+Test_00_Level_7	100	3	((14, 16), 2)
+Test_00_Level_7	100	4	
+Test_00_Level_7	100	5	((13, 16), 2)
+Test_00_Level_7	100	6	((12, 16), 2)
+Test_00_Level_7	101	0	
+Test_00_Level_7	101	1	
+Test_00_Level_7	101	2	((16, 15), 0)
+Test_00_Level_7	101	3	((14, 16), 2)
+Test_00_Level_7	101	4	
+Test_00_Level_7	101	5	((13, 16), 2)
+Test_00_Level_7	101	6	((12, 16), 2)
+Test_00_Level_7	102	0	
+Test_00_Level_7	102	1	
+Test_00_Level_7	102	2	((16, 15), 0)
+Test_00_Level_7	102	3	((14, 16), 2)
+Test_00_Level_7	102	4	
+Test_00_Level_7	102	5	((13, 16), 2)
+Test_00_Level_7	102	6	((12, 16), 2)
+Test_00_Level_7	103	0	
+Test_00_Level_7	103	1	
+Test_00_Level_7	103	2	((16, 15), 0)
+Test_00_Level_7	103	3	((14, 16), 2)
+Test_00_Level_7	103	4	
+Test_00_Level_7	103	5	((13, 16), 2)
+Test_00_Level_7	103	6	((12, 16), 2)
+Test_00_Level_7	104	0	
+Test_00_Level_7	104	1	
+Test_00_Level_7	104	2	((16, 15), 0)
+Test_00_Level_7	104	3	((14, 16), 2)
+Test_00_Level_7	104	4	
+Test_00_Level_7	104	5	((13, 16), 2)
+Test_00_Level_7	104	6	((12, 16), 2)
+Test_00_Level_7	105	0	
+Test_00_Level_7	105	1	
+Test_00_Level_7	105	2	((16, 15), 0)
+Test_00_Level_7	105	3	((14, 16), 2)
+Test_00_Level_7	105	4	
+Test_00_Level_7	105	5	((13, 16), 2)
+Test_00_Level_7	105	6	((12, 16), 2)
+Test_00_Level_7	106	0	
+Test_00_Level_7	106	1	
+Test_00_Level_7	106	2	((16, 15), 0)
+Test_00_Level_7	106	3	((14, 16), 2)
+Test_00_Level_7	106	4	
+Test_00_Level_7	106	5	((13, 16), 2)
+Test_00_Level_7	106	6	((12, 16), 2)
+Test_00_Level_7	107	0	
+Test_00_Level_7	107	1	
+Test_00_Level_7	107	2	((16, 15), 0)
+Test_00_Level_7	107	3	((14, 16), 2)
+Test_00_Level_7	107	4	
+Test_00_Level_7	107	5	((13, 16), 2)
+Test_00_Level_7	107	6	((12, 16), 2)
+Test_00_Level_7	108	0	
+Test_00_Level_7	108	1	
+Test_00_Level_7	108	2	((16, 15), 0)
+Test_00_Level_7	108	3	((14, 16), 2)
+Test_00_Level_7	108	4	
+Test_00_Level_7	108	5	((13, 16), 2)
+Test_00_Level_7	108	6	((12, 16), 2)

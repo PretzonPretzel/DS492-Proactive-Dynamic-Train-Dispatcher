@@ -1,3 +1,0 @@
-Matplotlib is building the font cache; this may take a moment.
-  0%|          | 0/494 [00:00<?, ?it/s]  0%|          | 1/494 [00:00<04:37,  1.78it/s] 10%|█         | 51/494 [00:00<00:04, 102.47it/s] 18%|█▊        | 90/494 [00:00<00:02, 166.35it/s] 27%|██▋       | 133/494 [00:00<00:01, 230.03it/s] 36%|███▋      | 180/494 [00:00<00:01, 291.17it/s] 41%|████▏     | 205/494 [00:01<00:01, 202.14it/s]
-Trajectory generation and verification succeeded!

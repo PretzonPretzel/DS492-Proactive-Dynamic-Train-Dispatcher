@@ -1,4 +1,0 @@
-[done] 00_scene_1_ll-2_a-1          norm= 1.0000 done=100.00% halts=   0 (0s)
---------------------------------------------------------------------------------
-SUM normalized reward over 1 envs: 1.0000   mean %done: 100.00%
-wrote dev/results/sipp_test.csv
