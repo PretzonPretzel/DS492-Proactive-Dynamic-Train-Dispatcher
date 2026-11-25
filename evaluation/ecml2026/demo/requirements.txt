@@ -1,0 +1,5 @@
+# Video generation dependencies
+imageio==2.38.2
+imageio-ffmpeg
+Pillow
+numpy
