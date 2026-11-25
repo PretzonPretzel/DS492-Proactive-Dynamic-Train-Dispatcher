@@ -36,6 +36,14 @@ Extract the 27 benchmark scenarios:
 python -m zipfile -e reinforcement_learning/curriculum/example_curriculum.zip reinforcement_learning/curriculum/curriculum
 ```
 
+### Demo Video Dependencies
+
+To reproduce the Flatland demonstration video, install the additional dependencies:
+
+```bash
+python -m pip install -r demo/requirements.txt
+```
+
 ## Running the Evaluation
 
 ### Single Scenario
