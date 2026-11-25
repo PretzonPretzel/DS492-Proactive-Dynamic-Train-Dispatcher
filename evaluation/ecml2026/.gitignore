@@ -22,3 +22,8 @@ reinforcement_learning/curriculum/curriculum/
 *.log
 *.tmp
 
+# Demo intermediate files
+demo/__pycache__/
+demo/initial_scenario.png
+demo/scenario_info.png
+demo/sipp_simulation.mp4
