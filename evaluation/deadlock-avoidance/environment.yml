@@ -1,8 +1,0 @@
-name: flatland-baselines
-dependencies:
-  - python==3.12.9
-  - pip:
-      - pytest
-      # DEPENDENCY SWITCH:
-      #- git+https://github.com/flatland-association/flatland-rl.git@v4.3.0
-      - flatland-rl[ml]==4.3.0

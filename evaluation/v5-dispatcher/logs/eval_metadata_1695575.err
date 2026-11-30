@@ -1,0 +1,5 @@
+/course/2026/fall/ds/492/mx6/ds2296/DS492-Proactive-Dynamic-Train-Dispatcher/.venv/lib/python3.12/site-packages/flatland/envs/rail_generators.py:341: UserWarning: Could not set all required cities! Created 1/2
+  warnings.warn(city_warning)
+/course/2026/fall/ds/492/mx6/ds2296/DS492-Proactive-Dynamic-Train-Dispatcher/.venv/lib/python3.12/site-packages/flatland/envs/rail_generators.py:234: UserWarning: [WARNING] Changing to Grid mode to place at least 2 cities.
+  warnings.warn("[WARNING] Changing to Grid mode to place at least 2 cities.")
+  0%|          | 0/149 [00:00<?, ?it/s] 49%|████▉     | 73/149 [00:00<00:00, 724.26it/s] 99%|█████████▉| 148/149 [00:00<00:00, 842.07it/s]
