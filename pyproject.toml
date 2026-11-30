@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { email = "ds2296@njit.edu" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "jupyterlab>=4.6.4",
     "numpy>=2.5.4",
