@@ -123,3 +123,19 @@ see [instructions](https://github.com/flatland-association/flatland-baselines/tr
 Open Research.
 
 See [FAB User Guide](https://github.com/flatland-association/flatland-benchmarks/blob/main/docs/USER_GUIDE.md).
+
+## Evaluation Results
+
+| Metric | Result |
+| --- | --- |
+| Scenarios evaluated | 5/5 |
+| Total normalized reward | 4.5799 / 5 |
+| Average normalized reward | 0.9160 |
+| Train completion rate | 76.00% |
+
+### Breakdown by Difficulty Tier
+
+| Tier (`test_id`) | Scenarios Evaluated | Average Normalized Reward | Train Completion Rate |
+| --- | --- | --- | --- |
+| Test_0 | 2/2 | 0.9604 | 90.00% |
+| Test_1 | 3/3 | 0.8864 | 66.67% |

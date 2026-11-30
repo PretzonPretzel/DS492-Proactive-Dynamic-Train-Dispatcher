@@ -13,43 +13,47 @@
 
 set -euo pipefail
 
-cd "$SLURM_SUBMIT_DIR"
+PROJECT_ROOT="/course/2026/fall/ds/492/mx6/ds2296/DS492-Proactive-Dynamic-Train-Dispatcher"
+VENV_DIR="${PROJECT_ROOT}/.venv"
+VENV_BIN="${VENV_DIR}/bin"
+SUBMISSION_PARENT_DIR="${PROJECT_ROOT}/evaluation/v5-dispatcher"
+
+INPUTS_DIR="${SUBMISSION_PARENT_DIR}/scenarios/debug-environments"
+METADATA_CSV="${INPUTS_DIR}/metadata.csv"
+OUTPUTS_DIR="${SUBMISSION_PARENT_DIR}/outputs"
+ANALYSIS_DIR="${SUBMISSION_PARENT_DIR}/analysis"
+
+test -d "${VENV_BIN}"
+test -f "${METADATA_CSV}"
+test -d "${SUBMISSION_PARENT_DIR}/submission"
+
+cd "$SUBMISSION_PARENT_DIR"
 mkdir -p logs
 
-# 1. Activate the uv environment
-source .venv/bin/activate
+# Empty and recreate local outputs and analysis directories
+rm -rf "$OUTPUTS_DIR" "$ANALYSIS_DIR"
+mkdir -p "$OUTPUTS_DIR" "$ANALYSIS_DIR"
 
-# 2. Load POLICY, OBS_BUILDER, checkpoint paths, and ECML_* hyperparameters from Dockerfile
-source submission.env
+# Replicate Dockerfile ENV variables on the host
+export POLICY="submission.my_policy.MyPolicy"
+export OBS_BUILDER="submission.my_observation_builder.MyObservationBuilder"
+export PYTHONPATH="${SUBMISSION_PARENT_DIR}:${PYTHONPATH:-}"
 
-# 3. Isolate /tmp cache paths per SLURM job on shared compute nodes
-JOB_SCRATCH="${SLURM_TMPDIR:-/tmp/$USER/$SLURM_JOB_ID}"
-mkdir -p "$JOB_SCRATCH/matplotlib" "$JOB_SCRATCH/xdg-cache" "$JOB_SCRATCH/pycache"
-export MPLCONFIGDIR="$JOB_SCRATCH/matplotlib"
-export XDG_CACHE_HOME="$JOB_SCRATCH/xdg-cache"
-export PYTHONPYCACHEPREFIX="$JOB_SCRATCH/pycache"
+# Use the fresh virtual environment directly and match CPU thread counts
+export VIRTUAL_ENV="${VENV_DIR}"
+export PATH="${VENV_BIN}:${PATH}"
+export OMP_NUM_THREADS="${SLURM_CPUS_PER_TASK}"
+export MKL_NUM_THREADS="${SLURM_CPUS_PER_TASK}"
 
-# 4. Replicate Docker WORKDIR import behavior and prevent CPU thread contention
-export PYTHONPATH="$SLURM_SUBMIT_DIR:${PYTHONPATH:-}"
-export OMP_NUM_THREADS=1
-export MKL_NUM_THREADS=1
-export SDL_VIDEODRIVER=dummy
+# Generate trajectories from metadata
+"${VENV_BIN}/flatland-trajectory-generate-from-metadata" \
+  --metadata-csv "$METADATA_CSV" \
+  --data-dir "$OUTPUTS_DIR"
 
-# 5. Empty and re-create local output and analysis folders (matching the Docker workflow)
-# Tip: Replace 'outputs'/'analysis' with 'outputs_$SLURM_JOB_ID'/'analysis_$SLURM_JOB_ID' if running concurrent jobs
-rm -rf "$SLURM_SUBMIT_DIR/outputs" "$SLURM_SUBMIT_DIR/analysis"
-mkdir -p "$SLURM_SUBMIT_DIR/outputs" "$SLURM_SUBMIT_DIR/analysis"
+# Run trajectory analysis and print report
+"${VENV_BIN}/flatland-trajectory-analysis" \
+  --root-data-dir "$OUTPUTS_DIR" \
+  --output-dir "$ANALYSIS_DIR"
 
-# 6. Step 1: Generate trajectories from metadata (replaces first docker run)
-flatland-trajectory-generate-from-metadata \
-  --metadata-csv "$SLURM_SUBMIT_DIR/scenarios/debug-environments/metadata.csv" \
-  --data-dir "$SLURM_SUBMIT_DIR/outputs"
-
-# 7. Step 2: Run trajectory analysis to generate the CSV report (replaces second docker run)
-flatland-trajectory-analysis \
-  --root-data-dir "$SLURM_SUBMIT_DIR/outputs" \
-  --output-dir "$SLURM_SUBMIT_DIR/analysis"
-
-# 8. Print the summary report into the SLURM stdout log
-ls -al "$SLURM_SUBMIT_DIR/analysis"
-cat "$SLURM_SUBMIT_DIR/analysis/all_trains_arrived.csv"
+ls -al "$ANALYSIS_DIR"
+cat "${ANALYSIS_DIR}/all_trains_arrived.csv"

@@ -13,29 +13,34 @@
 
 set -euo pipefail
 
-cd "$SLURM_SUBMIT_DIR"
-mkdir -p logs "results/metadata_$SLURM_JOB_ID"
+PROJECT_ROOT="/course/2026/fall/ds/492/mx6/ds2296/DS492-Proactive-Dynamic-Train-Dispatcher"
+VENV_DIR="${PROJECT_ROOT}/.venv"
+VENV_BIN="${VENV_DIR}/bin"
+SUBMISSION_PARENT_DIR="${PROJECT_ROOT}/evaluation/v5-dispatcher"
 
-# 1. Activate the uv environment
-source .venv/bin/activate
+INPUTS_DIR="${SUBMISSION_PARENT_DIR}/scenarios/debug-environments"
+METADATA_CSV="${INPUTS_DIR}/metadata.csv"
+DATA_DIR="${SLURM_TMPDIR:-/tmp}/flatland_meta_${SLURM_JOB_ID}"
 
-# 2. Load POLICY, OBS_BUILDER, checkpoint paths, and ECML_* hyperparameters from Dockerfile
-source submission.env
+test -d "${VENV_BIN}"
+test -f "${METADATA_CSV}"
+test -d "${SUBMISSION_PARENT_DIR}/submission"
 
-# 3. Isolate /tmp cache paths per SLURM job on shared compute nodes
-JOB_SCRATCH="${SLURM_TMPDIR:-/tmp/$USER/$SLURM_JOB_ID}"
-mkdir -p "$JOB_SCRATCH/matplotlib" "$JOB_SCRATCH/xdg-cache" "$JOB_SCRATCH/pycache"
-export MPLCONFIGDIR="$JOB_SCRATCH/matplotlib"
-export XDG_CACHE_HOME="$JOB_SCRATCH/xdg-cache"
-export PYTHONPYCACHEPREFIX="$JOB_SCRATCH/pycache"
+cd "$SUBMISSION_PARENT_DIR"
+mkdir -p logs "$DATA_DIR"
 
-# 4. Replicate Docker WORKDIR import behavior and prevent CPU thread contention
-export PYTHONPATH="$SLURM_SUBMIT_DIR:${PYTHONPATH:-}"
-export OMP_NUM_THREADS=1
-export MKL_NUM_THREADS=1
-export SDL_VIDEODRIVER=dummy
+# Replicate Dockerfile ENV variables on the host
+export POLICY="submission.my_policy.MyPolicy"
+export OBS_BUILDER="submission.my_observation_builder.MyObservationBuilder"
+export PYTHONPATH="${SUBMISSION_PARENT_DIR}:${PYTHONPATH:-}"
 
-# 5. Run metadata evaluation (replacing Docker's -v mount and /tmp output dir with local paths)
-flatland-trajectory-generate-from-metadata \
-  --metadata-csv "$SLURM_SUBMIT_DIR/scenarios/debug-environments/metadata.csv" \
-  --data-dir "$SLURM_SUBMIT_DIR/results/metadata_$SLURM_JOB_ID"
+# Use the fresh virtual environment directly and match CPU thread counts
+export VIRTUAL_ENV="${VENV_DIR}"
+export PATH="${VENV_BIN}:${PATH}"
+export OMP_NUM_THREADS="${SLURM_CPUS_PER_TASK}"
+export MKL_NUM_THREADS="${SLURM_CPUS_PER_TASK}"
+
+# Generate trajectories from metadata without movie callbacks
+"${VENV_BIN}/flatland-trajectory-generate-from-metadata" \
+  --metadata-csv "$METADATA_CSV" \
+  --data-dir "$DATA_DIR"

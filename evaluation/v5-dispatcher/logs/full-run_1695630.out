@@ -1,0 +1,15 @@
+total 4
+drwxr-xr-x 2 ds2296 ds2296   4096 Nov 30 17:03 .
+drwxr-xr-x 9 ds2296 ds2296   4096 Nov 30 17:02 ..
+-rw-r--r-- 1 ds2296 ds2296    473 Nov 30 17:03 agent_stats.csv
+-rw-r--r-- 1 ds2296 ds2296 110242 Nov 30 17:03 all_actions.csv
+-rw-r--r-- 1 ds2296 ds2296    244 Nov 30 17:03 all_trains_arrived.csv
+-rw-r--r-- 1 ds2296 ds2296  68199 Nov 30 17:03 all_trains_positions.csv
+-rw-r--r-- 1 ds2296 ds2296 296790 Nov 30 17:03 all_trains_rewards_dones_infos.csv
+-rw-r--r-- 1 ds2296 ds2296   1385 Nov 30 17:03 env_stats.csv
+episode_id,env_time,success_rate,normalized_reward
+Test_0_Level_0,154,0.8,0.9780645161290322
+Test_0_Level_1,119,1.0,0.9426470588235294
+Test_1_Level_0,79,1.0,0.9761904761904762
+Test_1_Level_1,93,1.0,1.0
+Test_1_Level_2,305,0.0,0.6830065359477124
