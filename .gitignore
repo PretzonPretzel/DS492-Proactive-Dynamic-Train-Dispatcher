@@ -1,0 +1,9 @@
+
+# Graph-attention experiment inputs and generated results
+.venv-ecml/
+.venv-reports/
+benchmarks/ecml2026/data/
+benchmarks/ecml2026/upstream/
+benchmarks/ecml2026/paper_upstream/
+benchmarks/ecml2026/runs/
+__pycache__/
