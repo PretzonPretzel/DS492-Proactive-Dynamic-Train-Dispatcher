@@ -22,3 +22,15 @@ reinforcement_learning/curriculum/curriculum/
 *.log
 *.tmp
 
+# Demo intermediate files
+demo/__pycache__/
+demo/initial_scenario.png
+demo/scenario_info.png
+demo/sipp_simulation.mp4
+
+# Dynamic demo intermediate files
+demo/shortest_path_simulation.mp4
+demo/sipp_completion_events.json
+demo/sipp_train_states.json
+demo/shortest_path_completion_events.json
+demo/shortest_path_train_states.json
