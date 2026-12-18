@@ -67,6 +67,7 @@ class PlannerRuntime:
         # escape moves measured net-negative (more halts, parked trains block
         # routes) — keep available for experimentation only
         self.escape_moves = os.environ.get("PLANNER_ESCAPE_MOVES", "0") == "1"
+        self.priority_order = None  # Optional initial-order callback; default preserves author behavior.
         self._initialized = False
         self.graph: Optional[NetGraph] = None
         self.res: Optional[Reservations] = None
@@ -123,6 +124,12 @@ class PlannerRuntime:
             return (agent.latest_arrival or 10 ** 9) - agent.earliest_departure - travel
 
         order = sorted(env.agents, key=slack)
+        if self.priority_order is not None:
+            handles = list(self.priority_order(env, [a.handle for a in order]))
+            if len(handles) != len(order) or set(handles) != {a.handle for a in order}:
+                raise ValueError("Initial priority callback must return every train exactly once")
+            by_handle = {a.handle: a for a in order}
+            order = [by_handle[h] for h in handles]
         for agent in order:
             self._plan_agent(env, agent.handle)
         self._initialized = True

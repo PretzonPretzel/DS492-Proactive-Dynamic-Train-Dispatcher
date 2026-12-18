@@ -17,7 +17,7 @@ from .evaluation import deadline
 from .sipp_priority import GATInitialPriority
 
 REPO = Path(__file__).resolve().parents[1]
-ROOT = REPO / 'benchmarks/ecml2026'
+ROOT = REPO / 'ecml2026'
 sys.path.insert(0, str(REPO / 'evaluation/ecml2026'))
 from submission.planner.runtime import PlannerRuntime
 
@@ -97,7 +97,7 @@ def worker(task):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--checkpoint', type=Path, default=ROOT/'runs/final_1694364/best.pt')
+    parser.add_argument('--checkpoint', type=Path, default=REPO/'evaluation/ecml2026/runs/final_1694364/best.pt')
     parser.add_argument('--split', choices=['development','test'], default='test')
     parser.add_argument('--workers', type=int, default=4)
     parser.add_argument('--output', type=Path, required=True)

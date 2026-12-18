@@ -25,7 +25,7 @@ from gat.environment import Scenario
 from gat.evaluation import deadline, native_analysis
 
 REPO = Path(__file__).resolve().parents[1]
-ROOT = REPO/'benchmarks/ecml2026'
+ROOT = REPO/'ecml2026'
 SOURCES = {
     'deadlock_avoidance': ('flatland-baselines', 'https://github.com/flatland-association/flatland-baselines.git', 'c5b344d43e231e26e54520732e0f63d6796785a7'),
     'adaptive_completion': ('adaptive-completion', 'https://github.com/dynamik1703/ecml2026-starterkit.git', '7d07d9391784231e2ee9eca08ae07b73c233d1c3'),
@@ -202,7 +202,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--methods',nargs='+',choices=list(SOURCES),default=list(SOURCES))
     parser.add_argument('--split',choices=('development','test'),default='development')
-    parser.add_argument('--output',type=Path,default=ROOT/'runs/paper_baselines_2026-11-02')
+    parser.add_argument('--output',type=Path,default=REPO/'evaluation/ecml2026/runs/paper_baselines_2026-11-02')
     args=parser.parse_args()
     args.output=args.output.resolve()
     failed=False

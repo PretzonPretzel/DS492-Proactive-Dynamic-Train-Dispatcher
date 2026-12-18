@@ -1,10 +1,10 @@
 # Graph-attention experiment inputs and generated results
 .venv-ecml/
 .venv-reports/
-benchmarks/ecml2026/data/
-benchmarks/ecml2026/upstream/
-benchmarks/ecml2026/paper_upstream/
-benchmarks/ecml2026/runs/
+ecml2026/data/
+ecml2026/upstream/
+ecml2026/paper_upstream/
+evaluation/ecml2026/runs/
 __pycache__/
 .DS_Store
 evaluation/.DS_Store

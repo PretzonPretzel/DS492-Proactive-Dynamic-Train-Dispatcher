@@ -11,7 +11,7 @@ import numpy as np
 
 REVISION = "54edacd63951bb7fe493aba24e399adc7a32bf53"
 URL = "https://github.com/flatland-association/ecml2026-starterkit.git"
-ROOT = Path("benchmarks/ecml2026")
+ROOT = Path("ecml2026")
 
 
 def digest(path):

@@ -25,10 +25,10 @@ service compliance. Public examples are not the 35 hidden competition cases.
 
 ```bash
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv-ecml/bin/python -m gat.evaluate_sipp \
-  --split test --workers 4 --output benchmarks/ecml2026/runs/sipp_gat_example
+  --split test --workers 4 --output evaluation/ecml2026/runs/sipp_gat_example
 ```
 
-The command uses `benchmarks/ecml2026/runs/final_1694364/best.pt` by default;
+The command uses `evaluation/ecml2026/runs/final_1694364/best.pt` by default;
 pass `--checkpoint` for another trusted compatible checkpoint. Each run requires
 a new output directory. `config.json` records input and source hashes,
 `episodes.json` records each paired result and GAT scores, and `results.json`

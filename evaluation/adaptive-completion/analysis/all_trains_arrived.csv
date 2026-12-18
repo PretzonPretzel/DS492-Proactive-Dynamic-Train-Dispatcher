@@ -1,6 +1,0 @@
-episode_id,env_time,success_rate,normalized_reward
-Test_0_Level_0,100,1.0,0.9651612903225808
-Test_0_Level_1,96,1.0,1.0
-Test_1_Level_0,58,1.0,0.9226190476190476
-Test_1_Level_1,93,1.0,1.0
-Test_1_Level_2,305,0.0,0.6372549019607843

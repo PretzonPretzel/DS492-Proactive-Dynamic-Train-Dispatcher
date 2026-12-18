@@ -23,7 +23,7 @@ All files above are in `gat/`. The entry point is `gat/main.py`.
 We can reuse the docker or build your own environment with the instruction below
 
 The commands below run from the repository root (the directory containing
-`gat/` and `benchmarks/`). Install Python 3.12 with `venv`, Git, and network
+`gat/` and `ecml2026/`). Install Python 3.12 with `venv`, Git, and network
 access first.
 
 Create and activate the virtual environment, then install the pinned CPU
@@ -33,10 +33,10 @@ dependencies:
 python3.12 -m venv .venv-ecml
 source .venv-ecml/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -r benchmarks/ecml2026/requirements.lock
+python -m pip install -r ecml2026/requirements.lock
 ```
 
-For CUDA, install `benchmarks/ecml2026/requirements.cuda.lock` instead of the
+For CUDA, install `ecml2026/requirements.cuda.lock` instead of the
 CPU lock, and use `--device cuda` when training. The CUDA environment requires
 a compatible NVIDIA GPU and driver.
 
@@ -53,8 +53,8 @@ shell, reactivate the environment with `source .venv-ecml/bin/activate` from
 the repository root. Run `deactivate` to leave it. For options, run
 `python gat/main.py --help`.
 
-Choose a new `--output` directory inside `benchmarks/ecml2026` for each run;
-the default is `benchmarks/ecml2026/runs/gat_ppo_admission_v1`. The runner does
+Choose a new `--output` directory inside `evaluation/ecml2026/runs` for each run;
+the default is `evaluation/ecml2026/runs/gat_ppo_admission_v1`. The runner does
 not resume existing runs. Only load scenario and checkpoint files you trust.
 
 Training uses completion and scheduled-stop rewards plus an elapsed-time cost.
@@ -72,7 +72,7 @@ For the SIPP initial-priority transfer experiment, see [SIPP with GAT initial pr
 
 ## Experimental multi-agent departure requests
 
-Run `python gat/main.py --multi-agent --device cpu --output benchmarks/ecml2026/runs/multi_agent_example` after setup (choose a new output directory). Existing episode, batch and validation options also apply. The default centralized priority policy remains available without the flag.
+Run `python gat/main.py --multi-agent --device cpu --output evaluation/ecml2026/runs/multi_agent_example` after setup (choose a new output directory). Existing episode, batch and validation options also apply. The default centralized priority policy remains available without the flag.
 
 At each departure conflict, every candidate train independently samples a binary request or yield using a shared GAT actor. The actor sees graph-based information, so this is not a strictly local-observation policy. A single centralized graph critic and the existing cooperative system reward train the joint policy using PPO. Shared parameters are updated jointly; trains do not have separate networks or individual rewards. At evaluation, requests are deterministic. Yielding trains are held; the existing admission guard resolves simultaneous requests in its fixed order. If all candidates yield, all are held and another decision can occur on a later step. Routing and movement remain with the fixed dispatcher.
 

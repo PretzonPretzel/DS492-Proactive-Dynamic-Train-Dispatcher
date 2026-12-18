@@ -237,7 +237,7 @@ def new_test_entries(output, seed_start):
     from reinforcement_learning.create_curriculum_envs import create_curriculum_env
     existing = load_manifest(ROOT)
     seen = {e['episode_sha256'] for entries in existing['splits'].values() for e in entries}
-    previous = ROOT/'runs/service_dispatch_v5/fresh_manifest.json'
+    previous = REPO/'evaluation/ecml2026/runs/service_dispatch_v5/fresh_manifest.json'
     if previous.exists():
         seen.update(e['episode_sha256'] for e in json.loads(previous.read_text())['entries'])
     entries = []
@@ -258,7 +258,7 @@ def new_test_entries(output, seed_start):
         if signature in seen:
             raise RuntimeError('Untouched scenario overlaps an existing corpus')
         seen.add(signature)
-        entries.append({'id':path.stem,'path':str(path.relative_to(ROOT)), 'seed':seed,
+        entries.append({'id':path.stem,'path':os.path.relpath(path, ROOT), 'seed':seed,
                         'sha256':digest(path), 'episode_sha256':signature})
     write_json(output/'unseen_manifest.json',{'entries':entries})
     return entries
@@ -289,8 +289,8 @@ def checkpoint(path, model, optimizer, state):
 def run(args):
     from filelock import FileLock
     output = args.output.resolve()
-    if not output.is_relative_to(ROOT.resolve()):
-        raise ValueError(f'Output must be inside {ROOT.resolve()} for scenario manifest paths')
+    if not output.is_relative_to(REPO.resolve()):
+        raise ValueError(f'Output must be inside {REPO.resolve()} for scenario manifest paths')
     output.mkdir(parents=True,exist_ok=True)
     with FileLock(str(output/'.lock'),timeout=0):
         if (output/'config.json').exists():
@@ -435,7 +435,7 @@ def main():
     parser.add_argument('--output',type=Path,default=None)
     args = parser.parse_args()
     if args.output is None:
-        args.output = ROOT / 'runs' / ('multi_agent_ppo_v1' if args.multi_agent else 'gat_ppo_admission_v1')
+        args.output = REPO / 'evaluation/ecml2026/runs' / ('multi_agent_ppo_v1' if args.multi_agent else 'gat_ppo_admission_v1')
     if args.episodes < 1 or args.workers < 1 or args.batch_episodes < 1:
         parser.error('episodes, workers and batch-episodes must be positive')
     if args.validation_interval < 1 or args.validation_interval % args.batch_episodes:

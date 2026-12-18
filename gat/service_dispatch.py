@@ -195,5 +195,5 @@ if __name__ == '__main__':
     parser.add_argument('--policies', nargs='+', choices=('shortest_path','service_dla'),
                         default=['shortest_path','service_dla'])
     parser.add_argument('--no-switches', action='store_true')
-    parser.add_argument('--output', type=Path, default=ROOT/'runs/service_dispatch_v1')
+    parser.add_argument('--output', type=Path, default=REPO/'evaluation/ecml2026/runs/service_dispatch_v1')
     run(parser.parse_args())

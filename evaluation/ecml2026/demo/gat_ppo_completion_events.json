@@ -1,0 +1,36 @@
+{
+    "scenario": "reinforcement_learning/curriculum/curriculum/example_curriculum/03_scene_1_ll-2_a-10.pkl",
+    "total_trains": 10,
+    "total_steps": 541,
+    "fps": 10,
+    "events": [
+        {
+            "train": 3,
+            "step": 118
+        },
+        {
+            "train": 2,
+            "step": 272
+        },
+        {
+            "train": 4,
+            "step": 275
+        },
+        {
+            "train": 8,
+            "step": 341
+        },
+        {
+            "train": 1,
+            "step": 406
+        },
+        {
+            "train": 0,
+            "step": 489
+        },
+        {
+            "train": 6,
+            "step": 517
+        }
+    ]
+}

@@ -114,7 +114,7 @@ example, after setup, run from the repository root:
   --batch-episodes 16 --validation-interval 32
 ```
 
-Use a new output directory inside `benchmarks/ecml2026` for each run. Training
+Use a new output directory inside `evaluation/ecml2026/runs` for each run. Training
 samples scenarios from the training split. Validation selects the best trained
 checkpoint by completion rate, then scheduled-stop visit rate, then native
 normalized reward. The selected checkpoint is frozen before evaluation.
@@ -127,7 +127,7 @@ seed does not establish performance across seeds.
 
 ## Outputs and metrics
 
-The default output directory is `benchmarks/ecml2026/runs/gat_ppo_admission_v1`.
+The default output directory is `evaluation/ecml2026/runs/gat_ppo_admission_v1`.
 The main artifacts are:
 
 - `config.json`: configuration, reward definition, dataset and source hashes.
